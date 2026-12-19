@@ -1,4 +1,4 @@
-# Footprinting & Scanning
+# 👣 Footprinting & Scanning
 
 In this section, you will learn about Host and Network Fingerprinting and Scanning. These are essential methods for detecting and identifying endpoints. This is the initial step for penetration testers when they begin assessing a network. By understanding these techniques, you will emulate the tactics and strategies used by adversaries, providing valuable insights into potential vulnerabilities and security gaps.
 
@@ -22,11 +22,3 @@ In this section, you will learn about Host and Network Fingerprinting and Scanni
 * **ICMP - Internet Control Message Protocol (RFC 792)**
   * Traceroute
   * Ping
-
-***
-
-***
-
-***
-
-**`Hacker's Mantra:`**`A breach alone is not a disaster, but mishandling it is. - Serene Davis`
