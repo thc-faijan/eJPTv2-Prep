@@ -34,13 +34,11 @@ nmap --script ftp-bounce -p 21 target-ip
 
 **`ftp-vsftpd-backdoor`**: Checks for the presence of the VSFTPD backdoor vulnerability.
 
-{% code fullWidth="false" %}
 
 ```bash
 nmap --script ftp-vsftpd-backdoor -p 21 target-ip
 ```
 
-{% endcode %}
 
 **`ftp-anon`**: Checks for anonymous FTP login.
 
