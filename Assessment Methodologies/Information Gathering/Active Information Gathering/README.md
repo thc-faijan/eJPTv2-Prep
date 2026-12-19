@@ -1,4 +1,4 @@
-# Active Information Gathering
+# 🧐 Active Information Gathering
 
 ## DNS (Domain Name System)
 **DNS (Domain Name System)** is a fundamental internet protocol that translates human-readable domain names (e.g., example.com) into numerical IP addresses (e.g., 192.0.2.1). It enables users to access websites and services by converting user-friendly domain names into machine-readable IP addresses, facilitating communication between devices on the internet. DNS plays a crucial role in ensuring efficient and reliable internet connectivity, making it possible for users to access online resources using familiar domain names instead of memorizing complex IP addresses.
