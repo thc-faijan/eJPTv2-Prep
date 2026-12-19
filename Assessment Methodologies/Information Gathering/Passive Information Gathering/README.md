@@ -23,7 +23,7 @@
 
 ### Google Dorks
 - `Google Dorks` are specific search queries that use advanced operators to help users find hidden information on the internet.
-- ``Wayback Machine` is an online tool provided by the Internet Archive that allows users to view archived versions of websites over time.
+- `Wayback Machine` is an online tool provided by the Internet Archive that allows users to view archived versions of websites over time.
 
 ### Email Harvesting 
 - `theHarvester` s a command-line tool used for gathering information like email addresses, subdomains, hosts, employee names, open ports, and banners from different public sources.
@@ -56,17 +56,17 @@ These methods can provide a more comprehensive understanding of the web applicat
 ## DNS Reconnaissance
 **DNS (Domain Name System) records** are used to map domain names to corresponding IP addresses and manage various aspects of domain names and associated services. There are different **types of DNS records**, including:
 
-1. A (Address) Record: Maps a domain name to an IPv4 address.
-2. AAAA (IPv6 Address) Record: Maps a domain name to an IPv6 address.
-3. CNAME (Canonical Name) Record: Creates an alias for a domain name, pointing to another domain's A or AAAA record.
-4. MX (Mail Exchange) Record: Specifies the mail server responsible for handling email messages for a domain.
-5. TXT (Text) Record: Contains human-readable text and is used for various purposes, like domain verification and SPF records.
-6. NS (Name Server) Record: Delegates the authority for a subdomain to a specific name server, identifying authoritative DNS servers.
-7. PTR (Pointer) Record: Used for reverse DNS lookups, mapping an IP address to a domain name.
-8. SOA (Start of Authority) Record: Contains essential information about the domain, such as primary name server and administrative email address.
-9. SRV (Service) Record: Defines the location of specific services within a domain, commonly used for SIP, XMPP, and other protocols.
+1. **A (Address) Record**: Maps a domain name to an IPv4 address.
+2. **AAAA (IPv6 Address) Record**: Maps a domain name to an IPv6 address.
+3. **CNAME (Canonical Name) Record**: Creates an alias for a domain name, pointing to another domain's A or AAAA record.
+4. **MX (Mail Exchange) Record**: Specifies the mail server responsible for handling email messages for a domain.
+5. **TXT (Text) Record**: Contains human-readable text and is used for various purposes, like domain verification and SPF records.
+6. **NS (Name Server) Record**: Delegates the authority for a subdomain to a specific name server, identifying authoritative DNS servers.
+7. **PTR (Pointer) Record**: Used for reverse DNS lookups, mapping an IP address to a domain name.
+8. **SOA (Start of Authority) Record**: Contains essential information about the domain, such as primary name server and administrative email address.
+9. **SRV (Service) Record**: Defines the location of specific services within a domain, commonly used for SIP, XMPP, and other protocols.
 
-10. CAA (Certificate Authority Authorization) Record: Specifies which certificate authorities are allowed to issue SSL/TLS certificates for a domain.
+10. **CAA (Certificate Authority Authorization) Record**: Specifies which certificate authorities are allowed to issue SSL/TLS certificates for a domain.
 
 There are around 50 standardized DNS record types defined by IANA in the DNS parameters registry. However, not all DNS servers support all of these types, and the ones mentioned above are the most commonly used for regular domain management and services.
 
