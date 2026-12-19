@@ -43,13 +43,13 @@ Nmap Scripts to enumerate the running SMB and Samba services.
 
 * **smb-protocols**: Attempts to list the supported protocols and dialects of a SMB server. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-protocols.html)
 
-{% code fullWidth="false" %}
+
 
 ```bash
 nmap -p445 --script smb-protocols <target>
 ```
 
-{% endcode %}
+
 
 * **smb-security-mode**: Returns information about the SMB security level determined by SMB. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-security-mode.html)
 
@@ -59,65 +59,46 @@ nmap --script smb-security-mode.nse -p445 <target>
 
 * **smb-enum-sessions**: Enumerates the users logged into a system either locally or through an SMB share. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-sessions.html)
 
-{% code overflow="wrap" %}
+
 
 ```bash
 nmap -p445 --script smb-enum-sessions.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
-
-{% code overflow="wrap" %}
 
 ```bash
 nmap --script smb-enum-sessions.nse -p445 <target>
 ```
 
-{% endcode %}
-
 * **smb-enum-shares:** Attempts to list shares using the *`srvsvc.NetShareEnumAll`* MSRPC function and retrieve more information about them using *`srvsvc.NetShareGetInfo`*. If access to those functions is denied, a list of common share names are checked. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-shares.html)
 
-{% code overflow="wrap" %}
 
 ```bash
 nmap --script smb-enum-shares.nse -p445 <target>
 ```
 
-{% endcode %}
-
-{% code overflow="wrap" %}
 
 ```bash
 nmap -p445 --script smb-enum-shares.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
-
-{% code overflow="wrap" %}
 
 ```bash
 nmap -p445 --script smb-enum-shares.nse,smb-ls --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
+
 
 * **smb-enum-users**: Attempts to enumerate the users on a remote Windows system, with as much information as possible, through two different techniques (*both over MSRPC, which uses port 445 or 139; see smb.lua*). The goal of this script is to discover all user accounts that exist on a remote system. This can be helpful for administration, by seeing who has an account on a server, or for penetration testing or network footprinting, by determining which accounts exist on a system. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-users.html)
 
-{% code overflow="wrap" %}
 
 ```bash
 nmap --script smb-enum-users.nse -p445 <target> 
 ```
 
-{% endcode %}
-
-{% code overflow="wrap" %}
-
 ```bash
 nmap -p445 --script smb-enum-users.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
-
-{% endcode %}
 
 * **smb-server-stats**: Attempts to grab the server's statistics over SMB and MSRPC, which uses TCP ports 445 or 139. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-server-stats.html)
 
@@ -125,13 +106,11 @@ nmap -p445 --script smb-enum-users.nse --script-args smbusername=administrator,s
 nmap --script smb-server-stats.nse -p445 <target>
 ```
 
-{% code overflow="wrap" %}
 
 ```bash
 nmap -p445 --script smb-server-stats.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
 
 * **smb-enum-domains**: Attempts to enumerate domains on a system, along with their policies. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-domains.html)
 
@@ -139,13 +118,11 @@ nmap -p445 --script smb-server-stats.nse --script-args smbusername=administrator
 nmap --script smb-enum-domains.nse -p445 <target>
 ```
 
-{% code overflow="wrap" %}
 
 ```bash
 nmap -p445 --script smb-enum-domains.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
 
 * **smb-enum-groups**: Obtains a list of groups from the remote Windows system, as well as a list of the group's users. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-groups.html)
 
@@ -153,13 +130,11 @@ nmap -p445 --script smb-enum-domains.nse --script-args smbusername=administrator
 nmap --script smb-enum-users.nse -p445 <target>
 ```
 
-{% code overflow="wrap" %}
 
 ```bash
 nmap -p445 --script smb-enum-users.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
 
-{% endcode %}
 
 * **smb-enum-services**: Retrieves the list of services running on a remote Windows system. Each service attribute contains service name, display name and service status of each service. - [Nmap Doc Page.](https://nmap.org/nsedoc/scripts/smb-enum-services.html)
 
@@ -167,13 +142,9 @@ nmap -p445 --script smb-enum-users.nse --script-args smbusername=administrator,s
 nmap --script smb-enum-services.nse -p445 <target>
 ```
 
-{% code overflow="wrap" %}
-
 ```bash
 nmap -p445 --script smb-enum-services.nse --script-args smbusername=administrator,smbpassword=smbserver_771 <target>
 ```
-
-{% endcode %}
 
 ### **Knowledge Center:**
 
@@ -187,13 +158,11 @@ A "**`null session`**" in SMB networking is an unauthenticated connection allowi
 
 * This command uses "`smbmap`" to list accessible shares on the specified target using a ***null session*** (guest access) without a password and specifying a comma as a delimiter for domain enumeration.
 
-{% code overflow="wrap" %}
 
 ```bash
 smbmap -u guest -p"" -d, -H <target>
 ```
 
-{% endcode %}
 
 * This command uses "`smbmap`" to enumerate shares on the indicated target, employing the "administrator" username and "smbserver\_771" password for authentication, while using a comma as a domain delimiter.
 
@@ -221,13 +190,11 @@ smbmap -H <target> -u administrator -p"smbserver_771" -r 'C$’
 
 * This command uses "`smbmap`" to upload the 'backdoor' file from '/root' to the 'C$\backdoor' directory on the specified target, authenticating as "administrator" with the password "smbserver\_771".
 
-{% code overflow="wrap" %}
 
 ```bash
 smbmap -H <target> -u administrator -p"smbserver_771" --upload '/root/backdoor' 'C$\backdoor’
 ```
 
-{% endcode %}
 
 * This command employs "smbmap" to download the 'flag.txt' file from the 'C$' share on the given target, using "administrator" as the username and "smbserver\_771" as the password for authentication.
 
