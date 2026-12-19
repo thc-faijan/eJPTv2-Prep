@@ -43,6 +43,9 @@ These notes are based on the course content provided by INE or eLearnSecurity fo
 # Topics Covered 
 
 Assessment Methodologies
+
 Assessment Methodologies: Auditing Fundamentals
+
 Host & Network Penetration Testing
+
 Web Application Penetration Testing
